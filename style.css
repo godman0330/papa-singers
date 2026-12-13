@@ -13,8 +13,8 @@
   --sky-soft: #e9f4fd;
   --sky-line: #cfe3f4;
   --ink: #1d2836;
-  --ink-soft: #42505f;
-  --muted: #6f7c8a;
+  --ink-soft: #3a4756;
+  --muted: #64707e;
   --gold: #d4a13f;
   --gold-bright: #e8c274;
   --gold-deep: #8d6a17;
@@ -171,7 +171,7 @@ ul, ol, dl, dd { margin: 0; padding: 0; list-style: none; }
 .btn:hover { transform: translateY(-1px); }
 .btn:active { transform: translateY(0); }
 
-.btn-gold { --btn-bg: linear-gradient(135deg, #e6bd6b, #d4a13f); --btn-fg: #2b1d04; --btn-bd: #c99739; box-shadow: 0 12px 26px -18px rgba(160, 115, 20, .95); }
+.btn-gold { --btn-bg: linear-gradient(135deg, #e6bd6b, #d4a13f); --btn-fg: #231704; --btn-bd: #c99739; box-shadow: 0 12px 26px -18px rgba(160, 115, 20, .95); font-weight: 600; }
 .btn-gold:hover { --btn-bg: linear-gradient(135deg, #f0d094, #e0b055); --btn-bd: #d8a648; }
 
 .btn-outline { --btn-bg: rgba(255, 255, 255, .6); --btn-fg: var(--ink); --btn-bd: var(--line-strong); }
@@ -602,10 +602,10 @@ input[type="text"], input[type="email"], input[type="tel"], input[type="password
   background: var(--paper); border: 1px solid var(--line-strong); border-radius: 4px;
   transition: border-color .2s, box-shadow .2s; appearance: none;
 }
-select { background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0h10L5 6z' fill='%236f7c8a'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; padding-right: 34px; }
+select { background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0h10L5 6z' fill='%23596573'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; padding-right: 34px; }
 textarea { resize: vertical; min-height: 84px; line-height: 1.7; }
 input:focus, select:focus, textarea:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgba(212, 161, 63, .16); }
-input::placeholder, textarea::placeholder { color: #a5aebb; }
+input::placeholder, textarea::placeholder { color: #93a0ae; }
 
 .checkline { display: flex; gap: 10px; align-items: flex-start; font-size: 13.5px; color: var(--ink-soft); line-height: 1.6; cursor: pointer; }
 .checkline input { width: 16px; height: 16px; margin-top: 3px; accent-color: var(--gold-deep); flex: none; }
