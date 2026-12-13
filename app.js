@@ -191,6 +191,8 @@
       $('#whoBadge').textContent = u.role === 'admin' ? '회' : '단';
       $('#whoBadge').classList.toggle('is-admin', u.role === 'admin');
     }
+    const navAuth = $('#navAuthBtn');
+    if (navAuth) navAuth.textContent = u ? '로그아웃' : '단원 로그인';
     $$('[data-admin-link], [data-admin-only], .admin-only').forEach((el) => { el.hidden = !isAdmin(); });
     const adminNav = $('.nav a[href="#/admin"]');
     if (adminNav) adminNav.hidden = !isAdmin();
@@ -800,6 +802,12 @@
 
     // 로그인
     $('#loginBtn').addEventListener('click', () => openLogin());
+    const navAuthBtn = $('#navAuthBtn');
+    if (navAuthBtn) navAuthBtn.addEventListener('click', () => {
+      $('#nav').classList.remove('is-open');
+      $('#menuBtn').setAttribute('aria-expanded', 'false');
+      if (me()) $('#logoutBtn').click(); else openLogin();
+    });
     $('#membersLoginBtn').addEventListener('click', () => openLogin('단원 공간은 로그인 후 이용할 수 있습니다.'));
     $('#logoutBtn').addEventListener('click', () => {
       db.session = null; save(); renderAuth();
