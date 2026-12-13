@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>명지초 파파싱어즈 | 창단 30주년</title>
+<meta name="description" content="서울 명지초등학교 아버지 합창단 파파싱어즈. 1997년 창단, 2027년 창단 30주년. 연도별 사진·영상 아카이브와 단원 공간.">
+<meta name="theme-color" content="#0d1b33">
+<meta property="og:title" content="명지초 파파싱어즈 | 창단 30주년">
+<meta property="og:description" content="평범한 아빠들의 만남이 이어져 하나의 소리를 만듭니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<!-- ───────────────────────── header ───────────────────────── -->
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/home" aria-label="파파싱어즈 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="18.2" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="20" cy="20" r="14.6" fill="none" stroke="currentColor" stroke-width=".6" stroke-dasharray="1 3"/><text x="20" y="25.4" text-anchor="middle" font-size="13" font-family="Georgia,serif" fill="currentColor">30</text></svg>
+      </span>
+      <span class="brand-text">
+        <strong>파파싱어즈</strong>
+        <small>MYONGJI PAPA SINGERS</small>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="주요 메뉴">
+      <a href="#/home" data-nav="home">30주년 소개</a>
+      <a href="#/archive" data-nav="archive">사진·영상 아카이브</a>
+      <a href="#/members" data-nav="members">단원 공간</a>
+      <a href="#/join" data-nav="join">신입 단원 모집</a>
+      <a href="#/admin" data-admin-only hidden>관리자</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="who" id="whoArea" hidden>
+        <span class="who-badge" id="whoBadge" aria-hidden="true">단</span>
+        <span class="who-name" id="whoName"></span>
+      </div>
+      <button class="btn btn-ghost btn-sm" id="loginBtn" type="button">단원 로그인</button>
+      <button class="btn btn-outline btn-sm" id="logoutBtn" type="button" hidden>로그아웃</button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ───────────────────────── HOME ───────────────────────── -->
+<section class="view" id="view-home" data-view="home">
+
+  <div class="hero">
+    <div class="hero-staff" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">명지초등학교 아버지 합창단 · Since 1997</p>
+        <h1 class="hero-title">
+          <span class="hero-title-main">파파싱어즈</span>
+          <span class="hero-title-sub">PAPA&nbsp;SINGERS</span>
+        </h1>
+        <blockquote class="slogan">
+          “평범한 아빠들의 만남이 하나의 소리를 만들고,<br class="br-desk">
+          아이들의 세상을 함께 알아가는 멋진 아빠들의 합창 파파싱어즈.”
+        </blockquote>
+        <p class="hero-lead">악보를 볼 줄 몰라도, 노래가 조금 서툴러도 괜찮습니다.<br class="br-desk"> 아빠의 진심이 담긴 목소리가 아이에게는 가장 큰 응원이 됩니다.</p>
+        <div class="hero-cta">
+          <a class="btn btn-gold" href="#/archive">사진·영상 아카이브</a>
+          <a class="btn btn-outline-light" href="#/join">신입 단원 문의</a>
+        </div>
+      </div>
+
+      <div class="hero-emblem" aria-hidden="true">
+        <svg class="emblem" viewBox="0 0 220 220" role="img">
+          <defs>
+            <path id="arcTop" d="M 34 110 A 76 76 0 0 1 186 110"/>
+            <path id="arcBot" d="M 38 110 A 72 72 0 0 0 182 110"/>
+          </defs>
+          <circle cx="110" cy="110" r="104" fill="none" stroke="currentColor" stroke-width="1" opacity=".5"/>
+          <circle cx="110" cy="110" r="96" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="1 5" opacity=".45"/>
+          <circle cx="110" cy="110" r="84" fill="none" stroke="currentColor" stroke-width=".8" opacity=".6"/>
+          <text class="emb-arc"><textPath href="#arcTop" startOffset="50%" text-anchor="middle">MYONGJI PAPA SINGERS</textPath></text>
+          <text x="110" y="122" text-anchor="middle" class="emb-num">30</text>
+          <text x="110" y="142" text-anchor="middle" class="emb-word">ANNIVERSARY</text>
+          <line x1="78" y1="150" x2="142" y2="150" stroke="currentColor" stroke-width=".8" opacity=".7"/>
+          <text class="emb-arc"><textPath href="#arcBot" startOffset="50%" text-anchor="middle">1997 — 2027</textPath></text>
+        </svg>
+      </div>
+    </div>
+
+    <ul class="hero-facts wrap">
+      <li><strong>1997</strong><span>창단</span></li>
+      <li><strong>30년</strong><span>이어온 하모니</span></li>
+      <li><strong>2027</strong><span>창단 30주년</span></li>
+      <li><strong>명지초</strong><span>서울 서대문구</span></li>
+    </ul>
+  </div>
+
+  <!-- 30주년 배너 -->
+  <div class="wrap">
+    <aside class="anniv-banner" aria-label="30주년 기념 공연 안내">
+      <div class="anniv-year">2027</div>
+      <div class="anniv-body">
+        <p class="anniv-kicker">창단 30주년 기념</p>
+        <h2>서른 해의 하모니, 다음 30년의 첫 소절</h2>
+        <p>서른 해 동안 선배 아빠에서 후배 아빠로 이어온 하모니, 이제 당신의 목소리로 다음 30년을 함께 채워 주세요.</p>
+        <p class="dim small">30주년 기념 연주회를 준비하고 있습니다. 일시와 장소가 확정되면 이 자리에서 가장 먼저 알려 드립니다.</p>
+      </div>
+      <div class="anniv-side">
+        <span class="tag tag-outline">일시 · 장소 확인 중</span>
+        <a class="btn btn-sm btn-outline" href="#/join">함께 준비하기</a>
+      </div>
+    </aside>
+  </div>
+
+  <!-- 회장 인사말 -->
+  <section class="section">
+    <div class="wrap greeting">
+      <div class="greeting-portrait" aria-hidden="true">
+        <svg viewBox="0 0 200 240"><rect width="200" height="240" fill="url(#pg)"/><circle cx="100" cy="96" r="34" fill="none" stroke="#c9a227" stroke-width="1.4" opacity=".8"/><path d="M52 196c10-30 26-44 48-44s38 14 48 44" fill="none" stroke="#c9a227" stroke-width="1.4" opacity=".8"/><text x="100" y="224" text-anchor="middle" font-size="9" fill="#c9a227" opacity=".85" font-family="sans-serif">PHOTO</text><defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16294a"/><stop offset="1" stop-color="#0b1526"/></linearGradient></defs></svg>
+      </div>
+      <div class="greeting-text">
+        <p class="eyebrow eyebrow-dark">회장 인사말</p>
+        <h2 class="section-title">아버지들이 모이면, 노래가 됩니다</h2>
+        <p>파파싱어즈를 찾아 주신 여러분, 반갑습니다.</p>
+        <p>아이들이 다니는 학교에서 아버지 몇 사람이 모여 노래를 부르기 시작한 것이 1997년입니다. 그때는 잘 부르는 사람보다 함께 부르고 싶은 사람이 먼저였습니다. 30년이 지난 지금도 그 마음은 그대로입니다.</p>
+        <p>매년 가을 음악학습발표회 마지막 무대에 서면, 객석의 아이들이 자기 아빠를 찾아 손을 흔듭니다. 우리가 서는 이유는 그 한 번의 손짓입니다. 노래로 아이들에게 보여 주고 싶은 것은 잘하는 모습이 아니라, 어른도 무언가를 함께 시작하고 오래 이어 간다는 것입니다.</p>
+        <p>2027년, 창단 30주년을 맞습니다. 30년을 함께한 단원들과, 앞으로 함께할 새로운 아빠들을 이 자리에서 만나고 싶습니다.</p>
+        <p class="signature">명지초 파파싱어즈 회장 <strong>이승우</strong></p>
+        <p class="tiny-note">※ 인사말은 시안용 초안입니다. 회장님 확인 후 문장을 다듬습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 활동 하이라이트 -->
+  <section class="section section-ivory">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow eyebrow-dark">무엇을 하는 사람들인가</p>
+        <h2 class="section-title">우리의 무대</h2>
+        <p class="section-sub">학교 기록으로 확인된 활동을 중심으로 정리했습니다.</p>
+      </header>
+      <div class="card-grid cols-3">
+        <article class="card feat">
+          <span class="feat-num">01</span>
+          <h3>음악학습발표회 특별연주</h3>
+          <p>매년 가을 명지초 음악학습발표회의 마지막 무대에 아버지들이 오릅니다. 아이들 학년 무대가 끝난 뒤, 객석의 가족들 앞에서 노래합니다.</p>
+          <p class="meta-line">제25회 2024.10.26 · 명지전문대학 체육관 특설무대<br>제26회 2026.10 · 학교 공식 영상 공개</p>
+        </article>
+        <article class="card feat">
+          <span class="feat-num">02</span>
+          <h3>첫 연주회, 그리고 나눔</h3>
+          <p>2012년 11월, 창단 15주년을 기념한 제1회 연주회가 원천교회에서 열렸습니다. 같은 자리에서 소년소녀가장돕기 성금 전달식도 함께 있었습니다.</p>
+          <p class="meta-line">2012.11.17(토) 19:00 · 원천교회</p>
+        </article>
+        <article class="card feat">
+          <span class="feat-num">03</span>
+          <h3>매년 3월, 새로운 아빠</h3>
+          <p>신입 단원은 매년 3월 초에 공고로 모집합니다. 노래 경력은 묻지 않습니다. 아이 학교에서 함께 무언가를 해 보고 싶은 아버지면 충분합니다.</p>
+          <p class="meta-line">2021 · 2022 · 2024 모집 공고 확인</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 연혁 요약 -->
+  <section class="section">
+    <div class="wrap">
+      <header class="section-head section-head-split">
+        <div>
+          <p class="eyebrow eyebrow-dark">연혁</p>
+          <h2 class="section-title">1997 → 2027</h2>
+        </div>
+        <a class="text-link" href="#/about">30주년 소개 전체 보기 →</a>
+      </header>
+      <ol class="timeline timeline-compact" id="homeTimeline"></ol>
+    </div>
+  </section>
+
+  <!-- 아카이브 미리보기 -->
+  <section class="section section-ivory">
+    <div class="wrap">
+      <header class="section-head section-head-split">
+        <div>
+          <p class="eyebrow eyebrow-dark">연도별 아카이브</p>
+          <h2 class="section-title">그해의 아빠들</h2>
+          <p class="section-sub">연도별로 사진과 영상을 모읍니다. 올리기는 로그인한 단원만.</p>
+        </div>
+        <a class="text-link" href="#/archive">아카이브 전체 →</a>
+      </header>
+      <div class="archive-grid" id="homeArchive"></div>
+    </div>
+  </section>
+
+  <section class="section cta-band">
+    <div class="wrap cta-inner">
+      <div>
+        <h2>아이 학교에서, 노래 한 소절 어떠세요?</h2>
+        <p>명지초 아버지라면 누구나 문의하실 수 있습니다. 다음 모집은 2027년 3월 초 예정입니다.</p>
+      </div>
+      <a class="btn btn-gold" href="#/join">신입 단원 문의하기</a>
+    </div>
+  </section>
+</section>
+
+<!-- ───────────────────────── ABOUT ───────────────────────── -->
+<section class="view" id="view-about" data-view="about" hidden>
+  <div class="page-hero">
+    <div class="wrap">
+      <p class="eyebrow">30주년 소개</p>
+      <h1 class="page-title">30년, 아버지들의 합창</h1>
+      <p class="page-lead">“평범한 아빠들의 만남이 하나의 소리를 만들고, 아이들의 세상을 함께 알아가는 멋진 아빠들의 합창 파파싱어즈.”</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="wrap about-intro">
+      <div class="about-copy">
+        <h2 class="section-title">우리는</h2>
+        <p class="about-slogan">평범한 아빠들의 만남이 하나의 소리를 만들고, 아이들의 세상을 함께 알아가는 멋진 아빠들의 합창 파파싱어즈.</p>
+        <p>악보를 볼 줄 몰라도, 노래가 조금 서툴러도 괜찮습니다. 아빠의 진심이 담긴 목소리가 아이에게는 가장 큰 응원이 됩니다.</p>
+        <p>서른 해 동안 선배 아빠에서 후배 아빠로 이어온 하모니, 이제 당신의 목소리로 다음 30년을 함께 채워 주세요.</p>
+        <p class="about-body-lead">파파싱어즈는 서울 명지초등학교 아버지들로 이루어진 합창단입니다. 아이들이 학교에서 노래하고 연주하는 것을 보면서, 아버지들도 무대에 서 보자는 마음으로 모였습니다.</p>
+        <p>학교에서는 매년 열리는 <strong>음악학습발표회</strong>의 특별 무대를 맡습니다. 2024년 제25회 발표회에서는 명지전문대학 체육관 특설무대에서 참빛콰이어·명지오케스트라와 함께 아버지들의 무대를 선보였고, 2026년 제26회 발표회 영상은 학교 공식 유튜브 채널에 올라와 있습니다.</p>
+        <p>노래를 직업으로 하는 사람은 거의 없습니다. 회사원, 자영업자, 그리고 아이를 키우는 평범한 아빠들입니다. 그래서 우리가 가장 중요하게 여기는 것은 완벽한 화음보다 <strong>매주 같은 자리에 다시 모이는 일</strong>입니다.</p>
+      </div>
+      <aside class="about-side">
+        <h3>한눈에 보기</h3>
+        <dl class="info-list">
+          <div><dt>단체명</dt><dd>명지초 파파싱어즈<br><span class="dim">(명지초등학교 아버지 합창단)</span></dd></div>
+          <div><dt>창단</dt><dd>1997년 <span class="need">근거</span><br><span class="dim">2012년 제1회 연주회가 ‘창단 15주년 기념’으로 기록</span></dd></div>
+          <div><dt>소속</dt><dd>서울 명지초등학교<br><span class="dim">서대문구 명지2길 32-20 (홍은동)</span></dd></div>
+          <div><dt>구성</dt><dd>아버지 합창단 <span class="need">확인 필요</span><br><span class="dim">파트 구성·단원 수는 추후 기재</span></dd></div>
+          <div><dt>지휘</dt><dd>지휘 ○○○ <span class="need">확인 필요</span></dd></div>
+          <div><dt>반주</dt><dd>반주 ○○○ <span class="need">확인 필요</span></dd></div>
+          <div><dt>정기 연습</dt><dd>매주 ○요일 ○○:○○ <span class="need">확인 필요</span></dd></div>
+          <div><dt>문의</dt><dd>회장 이승우<br><span class="dim">아래 ‘신입 단원 모집’에서 문의</span></dd></div>
+        </dl>
+        <p class="tiny-note">‘확인 필요’ 항목은 학교·단원 확인 후 이 파일에서 바로 고칠 수 있습니다.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section section-ivory">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow eyebrow-dark">연혁</p>
+        <h2 class="section-title">30년의 기록</h2>
+        <p class="section-sub">학교 게시판·공식 채널에서 확인된 기록을 바탕으로 정리했습니다. 빈 연도는 단원들의 사진과 기억으로 채워 갑니다.</p>
+      </header>
+      <ol class="timeline" id="fullTimeline"></ol>
+      <div class="source-note">
+        <h3>출처</h3>
+        <ul>
+          <li>명지초등학교 명지소식 「명지파파싱어즈 제1회 연주회」 (2012-12-05) — 창단 15주년 기념 제1회 연주회, 원천교회, 소년소녀가장돕기 성금 전달</li>
+          <li>명지초등학교 명지소식 「주인공은 나야 나! 전교생이 만들어낸 예술 향연」 (2024-11-19) — 제25회 음악학습발표회 파파싱어즈 특별연주</li>
+          <li>명지초등학교 공지사항 「명지 파파싱어즈 단원 모집」 (2021-03-12, 2022-03-25, 2024-03-04)</li>
+          <li>명지초등학교 공식 유튜브 「제 26회 음악학습발표회 파파싱어즈」 (2026-10-28 공개)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow eyebrow-dark">오시는 길</p>
+        <h2 class="section-title">명지초등학교</h2>
+      </header>
+      <div class="map-card">
+        <div class="map-visual" aria-hidden="true">
+          <svg viewBox="0 0 640 260" preserveAspectRatio="xMidYMid slice">
+            <rect width="640" height="260" fill="#eae4d6"/>
+            <g stroke="#d8cfbb" stroke-width="1">
+              <path d="M0 60H640M0 130H640M0 200H640M120 0V260M260 0V260M400 0V260M520 0V260"/>
+            </g>
+            <path d="M0 172C140 150 210 210 340 176s180-26 300 8" stroke="#c9a227" stroke-width="2.5" fill="none" opacity=".55"/>
+            <circle cx="336" cy="150" r="8" fill="#0d1b33"/>
+            <circle cx="336" cy="150" r="16" fill="none" stroke="#0d1b33" stroke-width="1" opacity=".4"/>
+          </svg>
+        </div>
+        <div class="map-info">
+          <p class="strong">서울특별시 서대문구 명지2길 32-20 (홍은동)</p>
+          <p class="dim">학교 대표전화 02-372-2872 · Fax 02-375-6996</p>
+          <p class="dim small">파파싱어즈 연습 장소와 시간은 확정 후 공지합니다.</p>
+          <a class="btn btn-sm btn-outline" href="https://map.kakao.com/link/search/%EB%AA%85%EC%A7%80%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90" target="_blank" rel="noopener">지도에서 보기</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ───────────────────────── ARCHIVE ───────────────────────── -->
+<section class="view" id="view-archive" data-view="archive" hidden>
+  <div class="page-hero page-hero-compact">
+    <div class="wrap page-hero-row">
+      <div>
+        <p class="eyebrow">연도별 사진 · 영상</p>
+        <h1 class="page-title">아카이브</h1>
+        <p class="page-lead">그해의 아빠들을 연도별로 모았습니다. 누구나 열람할 수 있고, 올리기는 로그인한 단원만 할 수 있습니다.</p>
+      </div>
+      <button class="btn btn-gold" id="uploadBtn" type="button">
+        <span aria-hidden="true">＋</span> 사진·영상 올리기
+      </button>
+    </div>
+  </div>
+
+  <section class="section section-tight">
+    <div class="wrap">
+      <div class="filter-bar">
+        <div class="chips" id="yearChips" role="tablist" aria-label="연도 선택"></div>
+        <div class="search-box">
+          <input type="search" id="archiveSearch" placeholder="제목·설명 검색" aria-label="아카이브 검색" autocomplete="off">
+        </div>
+      </div>
+      <p class="permission-line" id="archivePermission"></p>
+      <div class="archive-grid" id="archiveGrid"></div>
+      <div class="empty" id="archiveEmpty" hidden>
+        <span class="empty-mark" aria-hidden="true">♪</span>
+        <p class="empty-title">이 해의 기록이 아직 없습니다</p>
+        <p class="empty-desc">단원이시라면 첫 사진을 올려 주세요. 오래된 사진은 스캔해서 올려도 좋습니다.</p>
+        <button class="btn btn-sm btn-outline" data-action="upload">사진 올리기</button>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ───────────────────────── MEMBERS ───────────────────────── -->
+<section class="view" id="view-members" data-view="members" hidden>
+  <div class="page-hero page-hero-compact">
+    <div class="wrap">
+      <p class="eyebrow">단원 공간</p>
+      <h1 class="page-title">연습 일정과 공지</h1>
+      <p class="page-lead">단원에게는 일정과 공지 전체가, 방문자에게는 공개 공지 한 건이 보입니다.</p>
+    </div>
+  </div>
+
+  <section class="section section-tight">
+    <div class="wrap">
+      <div class="guest-lock" id="membersLock" hidden>
+        <div class="lock-illustration" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="10" width="16" height="10" rx="1.5"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10"/><circle cx="12" cy="15" r="1.2"/></svg>
+        </div>
+        <div>
+          <h2>단원 전용 공간입니다</h2>
+          <p>연습 일정 전체와 단원 공지는 로그인한 단원에게만 보입니다. 아래 공개 공지는 누구나 읽을 수 있습니다.</p>
+          <button class="btn btn-gold btn-sm" id="membersLoginBtn" type="button">단원 로그인</button>
+        </div>
+      </div>
+
+      <div class="members-grid">
+        <div class="panel">
+          <header class="panel-head">
+            <h2>연습 일정</h2>
+            <span class="panel-badge" id="scheduleCount"></span>
+          </header>
+          <div class="calendar" id="calendar" aria-label="연습 일정 달력"></div>
+          <ul class="schedule-list" id="scheduleList"></ul>
+          <button class="btn btn-sm btn-outline admin-only" id="addScheduleBtn" type="button" hidden>일정 추가</button>
+        </div>
+
+        <div class="panel">
+          <header class="panel-head">
+            <h2>공지사항</h2>
+            <span class="panel-badge">공개 1건 · 단원 전용</span>
+          </header>
+          <ul class="notice-list" id="noticeList"></ul>
+          <button class="btn btn-sm btn-outline admin-only" id="addNoticeBtn" type="button" hidden>공지 작성</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ───────────────────────── JOIN ───────────────────────── -->
+<section class="view" id="view-join" data-view="join" hidden>
+  <div class="page-hero page-hero-compact">
+    <div class="wrap">
+      <p class="eyebrow">신입 단원 모집</p>
+      <h1 class="page-title">아버지, 같이 부르실래요?</h1>
+      <p class="page-lead">아래 내용을 남겨 주시면 회장이 확인 후 연락드립니다. 다음 신입 단원 모집은 2027년 3월 초 예정입니다.</p>
+    </div>
+  </div>
+
+  <section class="section section-tight">
+    <div class="wrap join-grid">
+      <form class="join-form" id="joinForm" novalidate>
+        <div class="field">
+          <label for="jName">이름 <span class="req">필수</span></label>
+          <input id="jName" name="name" type="text" autocomplete="name" required placeholder="홍길동">
+        </div>
+        <div class="field">
+          <label for="jGrade">자녀 학년 <span class="req">필수</span></label>
+          <select id="jGrade" name="grade" required>
+            <option value="">선택해 주세요</option>
+            <option>1학년</option><option>2학년</option><option>3학년</option>
+            <option>4학년</option><option>5학년</option><option>6학년</option>
+            <option>졸업생(명지초)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="jPhone">연락처 <span class="req">필수</span></label>
+          <input id="jPhone" name="phone" type="tel" autocomplete="tel" required placeholder="010-0000-0000">
+        </div>
+        <div class="field">
+          <label for="jEmail">이메일</label>
+          <input id="jEmail" name="email" type="email" autocomplete="email" placeholder="선택 입력">
+        </div>
+        <div class="field">
+          <label for="jPart">희망 파트</label>
+          <select id="jPart" name="part">
+            <option value="상관없음">상관없음</option>
+            <option>테너</option><option>베이스</option><option>바리톤</option><option>리드</option>
+          </select>
+        </div>
+        <div class="field field-full">
+          <label for="jNote">하고 싶은 말</label>
+          <textarea id="jNote" name="note" rows="3" placeholder="노래 경험, 가능한 연습 시간, 궁금한 점 등"></textarea>
+        </div>
+        <div class="field field-full">
+          <label class="checkline">
+            <input type="checkbox" id="jAgree" required>
+            <span>연락을 위해 이름·연락처를 회장이 확인하는 데 동의합니다. <span class="req">필수</span></span>
+          </label>
+        </div>
+        <div class="field field-full form-actions">
+          <button class="btn btn-gold" type="submit">문의 남기기</button>
+          <p class="form-note">시안에서는 이 브라우저에만 저장됩니다. 실제 오픈 시 회장 메일로 전달되도록 연결합니다.</p>
+        </div>
+      </form>
+
+      <aside class="join-side">
+        <h2>이런 분을 기다립니다</h2>
+        <ul class="check-list">
+          <li>명지초에 다니는 아이를 둔 아버지</li>
+          <li>노래를 잘하지 않아도 괜찮습니다</li>
+          <li>한 달에 두 번, 연습 자리에 나올 수 있는 분</li>
+          <li>아이들 앞에서 한 번쯤 무대에 서 보고 싶은 분</li>
+        </ul>
+        <div class="join-quote">
+          <p>“처음엔 음치였습니다. 지금은 아이가 ‘아빠 나와!’ 하고 손을 흔듭니다.”</p>
+          <span>— 단원 인터뷰 자리 (내용 확인 후 게재)</span>
+        </div>
+        <div class="join-hours">
+          <h3>모집 일정</h3>
+          <p><strong>2027년 3월 초</strong> 공고 예정<br><span class="dim">2021 · 2022 · 2024년 모두 3월 초 공고</span></p>
+          <p class="dim small">연습 시간·장소는 확정 후 공지합니다.</p>
+        </div>
+      </aside>
+    </div>
+
+    <div class="form-success wrap" id="joinSuccess" hidden>
+      <span class="success-mark" aria-hidden="true">✓</span>
+      <h2>문의가 접수되었습니다</h2>
+      <p id="joinSuccessMsg"></p>
+      <div class="success-actions">
+        <a class="btn btn-sm btn-outline" href="#/home">홈으로</a>
+        <button class="btn btn-sm btn-gold" type="button" id="joinAgain">한 번 더 작성</button>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ───────────────────────── ADMIN ───────────────────────── -->
+<section class="view" id="view-admin" data-view="admin" hidden>
+  <div class="page-hero page-hero-compact">
+    <div class="wrap">
+      <p class="eyebrow">회장 · 관리자</p>
+      <h1 class="page-title">관리자 페이지</h1>
+      <p class="page-lead">회원 승인, 초대코드, 게시물 관리, 가입 문의 확인을 한곳에서 합니다.</p>
+    </div>
+  </div>
+
+  <section class="section section-tight">
+    <div class="wrap">
+      <div class="stat-row">
+        <div class="stat"><span id="statPending">0</span><small>승인 대기 회원</small></div>
+        <div class="stat"><span id="statMembers">0</span><small>단원</small></div>
+        <div class="stat"><span id="statPosts">0</span><small>게시물</small></div>
+        <div class="stat"><span id="statApps">0</span><small>가입 문의</small></div>
+      </div>
+
+      <div class="admin-grid">
+        <section class="panel">
+          <header class="panel-head"><h2>회원 관리</h2><span class="panel-badge">승인 · 삭제</span></header>
+          <ul class="admin-list" id="memberList"></ul>
+        </section>
+
+        <section class="panel">
+          <header class="panel-head"><h2>초대코드</h2><span class="panel-badge">가입 시 필요</span></header>
+          <form class="inline-form" id="inviteForm">
+            <input id="inviteCode" placeholder="예: PAPA2027" maxlength="16" required>
+            <input id="inviteLabel" placeholder="설명 (예: 2027 신입)" maxlength="30">
+            <button class="btn btn-sm btn-gold" type="submit">추가</button>
+          </form>
+          <ul class="admin-list" id="inviteList"></ul>
+        </section>
+
+        <section class="panel panel-wide">
+          <header class="panel-head"><h2>게시물 관리</h2><span class="panel-badge">수정 · 삭제</span></header>
+          <ul class="admin-list" id="postAdminList"></ul>
+        </section>
+
+        <section class="panel panel-wide">
+          <header class="panel-head"><h2>가입 문의</h2><span class="panel-badge">신입 단원 모집 폼</span></header>
+          <ul class="admin-list" id="appList"></ul>
+        </section>
+
+        <section class="panel panel-wide">
+          <header class="panel-head"><h2>데이터</h2><span class="panel-badge">이 브라우저에만 저장</span></header>
+          <p class="dim">시안 데이터는 이 브라우저의 로컬 저장소에만 있습니다. 백업해 두거나 초기화할 수 있습니다.</p>
+          <div class="data-actions">
+            <button class="btn btn-sm btn-outline" id="exportBtn" type="button">JSON 내보내기</button>
+            <label class="btn btn-sm btn-outline file-btn">JSON 가져오기<input type="file" id="importInput" accept="application/json" hidden></label>
+            <button class="btn btn-sm btn-danger" id="resetBtn" type="button">데모 데이터 초기화</button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </section>
+</section>
+
+</main>
+
+<!-- ───────────────────────── footer ───────────────────────── -->
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark brand-mark-lg" aria-hidden="true">
+        <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="18.2" fill="none" stroke="currentColor" stroke-width="1"/><text x="20" y="25.4" text-anchor="middle" font-size="13" font-family="Georgia,serif" fill="currentColor">30</text></svg>
+      </span>
+      <div>
+        <strong>명지초 파파싱어즈</strong>
+        <p>서울 명지초등학교 아버지 합창단<br>1997년 창단 · 2027년 창단 30주년</p>
+      </div>
+    </div>
+    <nav class="footer-nav" aria-label="바로가기">
+      <a href="#/about">30주년 소개</a>
+      <a href="#/archive">아카이브</a>
+      <a href="#/members">단원 공간</a>
+      <a href="#/join">신입 단원</a>
+      <a href="#/admin" data-admin-link hidden>관리자</a>
+    </nav>
+    <div class="footer-meta">
+      <p>서울특별시 서대문구 명지2길 32-20 (홍은동)</p>
+      <p class="dim">© 2026 명지초 파파싱어즈. 30주년 홈페이지 시안.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ───────────────────────── modals ───────────────────────── -->
+<div class="modal" id="loginModal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+    <button class="modal-x" type="button" data-close aria-label="닫기">✕</button>
+    <h2 id="loginTitle">단원 로그인</h2>
+    <p class="modal-sub">사진·영상 올리기와 단원 공지는 로그인한 단원만 이용할 수 있습니다.</p>
+
+    <div class="tabs" role="tablist">
+      <button class="tab is-active" data-tab="login" role="tab" type="button">로그인</button>
+      <button class="tab" data-tab="signup" role="tab" type="button">초대코드로 가입</button>
+    </div>
+
+    <form class="tab-pane is-active" id="loginForm" data-pane="login">
+      <div class="field">
+        <label for="loginEmail">이메일</label>
+        <input id="loginEmail" type="email" autocomplete="email" placeholder="member@papasingers.kr">
+      </div>
+      <div class="field">
+        <label for="loginPw">비밀번호</label>
+        <input id="loginPw" type="password" autocomplete="current-password" placeholder="데모 계정은 1234">
+      </div>
+      <p class="form-error" id="loginError" hidden></p>
+      <button class="btn btn-gold btn-block" type="submit">로그인</button>
+    </form>
+
+    <form class="tab-pane" id="signupForm" data-pane="signup" hidden>
+      <div class="field">
+        <label for="suName">이름</label>
+        <input id="suName" type="text" autocomplete="name" placeholder="홍길동">
+      </div>
+      <div class="field">
+        <label for="suEmail">이메일</label>
+        <input id="suEmail" type="email" autocomplete="email" placeholder="dad@example.com">
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="suPw">비밀번호</label>
+          <input id="suPw" type="password" autocomplete="new-password" placeholder="4자 이상">
+        </div>
+        <div class="field">
+          <label for="suPart">파트</label>
+          <select id="suPart">
+            <option>테너</option><option>베이스</option><option>바리톤</option><option>리드</option><option>상관없음</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="suCode">초대코드</label>
+        <input id="suCode" type="text" placeholder="회장에게 받은 코드" autocomplete="off">
+      </div>
+      <p class="form-error" id="signupError" hidden></p>
+      <button class="btn btn-gold btn-block" type="submit">가입 신청</button>
+      <p class="form-note">가입 신청 후 회장 승인까지 기다려 주세요.</p>
+    </form>
+
+    <div class="demo-box">
+      <p class="demo-title">바로 체험해 보기</p>
+      <div class="demo-btns">
+        <button class="btn btn-sm btn-navy" type="button" id="demoAdmin">회장님(관리자) 체험 로그인</button>
+        <button class="btn btn-sm btn-outline" type="button" id="demoMember">단원 체험 로그인</button>
+      </div>
+      <p class="tiny-note">데모 계정: 회장 president@papasingers.kr · 단원 member@papasingers.kr (비밀번호 1234)</p>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="uploadModal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card modal-wide" role="dialog" aria-modal="true" aria-labelledby="uploadTitle">
+    <button class="modal-x" type="button" data-close aria-label="닫기">✕</button>
+    <h2 id="uploadTitle">사진·영상 올리기</h2>
+    <p class="modal-sub" id="uploadSub">그해의 사진이나 영상을 남겨 주세요. 올린 사람 이름이 함께 표시됩니다.</p>
+
+    <div class="seg" role="tablist">
+      <button class="seg-btn is-active" data-kind="photo" type="button">사진</button>
+      <button class="seg-btn" data-kind="video" type="button">영상</button>
+    </div>
+
+    <form id="uploadForm">
+      <input type="hidden" id="editId" value="">
+
+      <div class="field" id="photoField">
+        <label for="photoInput">사진 파일</label>
+        <label class="drop" id="dropZone">
+          <input type="file" id="photoInput" accept="image/*" hidden>
+          <span class="drop-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="1.5"/><circle cx="8.5" cy="10" r="1.6"/><path d="M3 16.5 8.8 11l4.2 4.2L16 12l5 5"/></svg>
+          </span>
+          <span class="drop-text">눌러서 사진 선택 (여러 장 가능)</span>
+          <span class="drop-sub">JPG · PNG · HEIC → 자동으로 줄여서 저장합니다</span>
+        </label>
+        <div class="preview-row" id="photoPreview"></div>
+      </div>
+
+      <div class="field" id="videoField" hidden>
+        <label for="videoUrl">유튜브 주소</label>
+        <input id="videoUrl" type="url" placeholder="https://youtu.be/… 또는 https://www.youtube.com/watch?v=…">
+        <p class="hint">유튜브 링크를 붙이면 자동으로 영상이 들어갑니다. (권장)</p>
+        <label for="videoFile" class="mt">또는 영상 파일 (5MB 이하)</label>
+        <input id="videoFile" type="file" accept="video/mp4,video/webm,video/quicktime">
+        <p class="hint">영상 파일은 이 브라우저에만 저장됩니다. 큰 영상은 유튜브에 올린 뒤 링크를 붙여 주세요.</p>
+        <div class="preview-row" id="videoPreview"></div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="postYear">연도</label>
+          <select id="postYear"></select>
+        </div>
+        <div class="field">
+          <label for="postDate">촬영일 (선택)</label>
+          <input id="postDate" type="date">
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="postTitle">제목</label>
+        <input id="postTitle" type="text" placeholder="예: 2024 음악학습발표회 무대" maxlength="80">
+      </div>
+      <div class="field">
+        <label for="postDesc">설명</label>
+        <textarea id="postDesc" rows="3" placeholder="그날의 이야기를 한두 줄 남겨 주세요." maxlength="400"></textarea>
+      </div>
+
+      <div class="field">
+        <label>공개 범위</label>
+        <div class="radio-row">
+          <label class="radio"><input type="radio" name="visibility" value="public" checked> <span>전체 공개 — 누구나 볼 수 있음</span></label>
+          <label class="radio"><input type="radio" name="visibility" value="members"> <span>단원만 — 로그인한 단원에게만</span></label>
+        </div>
+      </div>
+
+      <p class="form-error" id="uploadError" hidden></p>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-close>취소</button>
+        <button class="btn btn-gold" type="submit" id="uploadSubmit">올리기</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal" id="detailModal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card modal-wide modal-detail" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+    <button class="modal-x" type="button" data-close aria-label="닫기">✕</button>
+    <div id="detailBody"></div>
+    <div class="detail-actions" id="detailActions"></div>
+  </div>
+</div>
+
+<div class="modal" id="promptModal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card modal-narrow" role="dialog" aria-modal="true" aria-labelledby="promptTitle">
+    <button class="modal-x" type="button" data-close aria-label="닫기">✕</button>
+    <h2 id="promptTitle">일정 추가</h2>
+    <form id="scheduleForm">
+      <div class="field"><label for="scTitle">제목</label><input id="scTitle" type="text" placeholder="예: 12월 정기 연습" required></div>
+      <div class="field-row">
+        <div class="field"><label for="scDate">날짜</label><input id="scDate" type="date" required></div>
+        <div class="field"><label for="scTime">시간</label><input id="scTime" type="time"></div>
+      </div>
+      <div class="field"><label for="scPlace">장소</label><input id="scPlace" type="text" placeholder="예: 명지초 음악실"></div>
+      <div class="field"><label for="scMemo">메모</label><input id="scMemo" type="text" placeholder="곡·파트 연습 등"></div>
+      <p class="form-error" id="scheduleError" hidden></p>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-close>취소</button>
+        <button class="btn btn-gold" type="submit">추가</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal" id="noticeModal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card modal-narrow" role="dialog" aria-modal="true" aria-labelledby="noticeTitleLabel">
+    <button class="modal-x" type="button" data-close aria-label="닫기">✕</button>
+    <h2 id="noticeTitleLabel">공지 작성</h2>
+    <form id="noticeForm">
+      <div class="field"><label for="ntTitle">제목</label><input id="ntTitle" type="text" required maxlength="80"></div>
+      <div class="field"><label for="ntBody">내용</label><textarea id="ntBody" rows="4" required maxlength="600"></textarea></div>
+      <div class="field">
+        <label class="checkline"><input type="checkbox" id="ntPublic"><span>전체 공개 (방문자도 읽을 수 있음)</span></label>
+      </div>
+      <p class="form-error" id="noticeError" hidden></p>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-close>취소</button>
+        <button class="btn btn-gold" type="submit">등록</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal" id="confirmModal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card modal-narrow" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+    <h2 id="confirmTitle">확인해 주세요</h2>
+    <p class="modal-sub" id="confirmMsg" style="white-space:pre-line"></p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>취소</button>
+      <button class="btn btn-gold" type="button" id="confirmYes">확인</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast-wrap" id="toastWrap" aria-live="polite" aria-atomic="false"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
