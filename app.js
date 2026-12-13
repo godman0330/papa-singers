@@ -199,9 +199,9 @@
   /* ─────────── 장소 표시용 이미지 (사진이 없을 때) ─────────── */
   function placeholder(year, label) {
     const tones = {
-      old: ['#1a2c4a', '#0b1526', '#c2a04a'],
-      mid: ['#1d3556', '#0c1a30', '#dcc07c'],
-      new: ['#223a5e', '#101f36', '#e0c98d']
+      old: ['#eef7fe', '#dcecfa', '#2b6f9e'],
+      mid: ['#f6fbff', '#e6f2fc', '#2f86c9'],
+      new: ['#fffaf0', '#fdeed6', '#a97a1f']
     };
     const t = year < 2016 ? tones.old : (year < 2024 ? tones.mid : tones.new);
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360">
@@ -213,9 +213,9 @@
       </g>
       <rect x="18" y="18" width="444" height="324" fill="none" stroke="${t[2]}" stroke-opacity=".38"/>
       <text x="240" y="150" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="${t[2]}" fill-opacity=".8">♪</text>
-      <text x="240" y="212" text-anchor="middle" font-family="Georgia,serif" font-size="62" fill="#f6f1e2" fill-opacity=".92">${year}</text>
-      <text x="240" y="252" text-anchor="middle" font-family="sans-serif" font-size="12" letter-spacing="4" fill="${t[2]}" fill-opacity=".85">PAPA SINGERS</text>
-      <text x="240" y="316" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f6f1e2" fill-opacity=".55">${label}</text>
+      <text x="240" y="212" text-anchor="middle" font-family="Georgia,serif" font-size="62" fill="#1d2836" fill-opacity=".82">${year}</text>
+      <text x="240" y="252" text-anchor="middle" font-family="sans-serif" font-size="12" letter-spacing="4" fill="${t[2]}" fill-opacity=".9">PAPA SINGERS</text>
+      <text x="240" y="316" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#6f7c8a">${label}</text>
     </svg>`;
     return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
   }
@@ -486,7 +486,7 @@
     $('#photoPreview').innerHTML = pendingPhotos.map((src, i) =>
       `<div style="position:relative"><img src="${src}" alt="미리보기 ${i + 1}">
         <button type="button" data-remove-photo="${i}" aria-label="사진 빼기"
-          style="position:absolute;top:-6px;right:-6px;width:22px;height:22px;border-radius:50%;border:0;background:#0c1a30;color:#fff;font-size:11px;cursor:pointer">✕</button>
+          style="position:absolute;top:-6px;right:-6px;width:22px;height:22px;border-radius:50%;border:0;background:#1c5f96;color:#fff;font-size:11px;cursor:pointer">✕</button>
       </div>`).join('');
   }
 
@@ -504,7 +504,7 @@
           const canvas = document.createElement('canvas');
           canvas.width = w; canvas.height = h;
           const ctx = canvas.getContext('2d');
-          ctx.fillStyle = '#0c1a30';
+          ctx.fillStyle = '#ffffff';
           ctx.fillRect(0, 0, w, h);
           ctx.drawImage(img, 0, 0, w, h);
           resolve(canvas.toDataURL('image/jpeg', quality));

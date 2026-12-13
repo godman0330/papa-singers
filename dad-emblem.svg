@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="아버지 합창단 엠블럼">
+  <defs>
+    <linearGradient id="dbg" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#fff3dc"/>
+    </linearGradient>
+    <clipPath id="dclip"><circle cx="24" cy="24" r="21.2"/></clipPath>
+  </defs>
+  <circle cx="24" cy="24" r="22.7" fill="url(#dbg)"/>
+  <circle cx="24" cy="24" r="22.7" fill="none" stroke="#d9ae5a" stroke-width="1.3"/>
+  <circle cx="24" cy="24" r="20.4" fill="none" stroke="#e6c98f" stroke-width="0.7" stroke-dasharray="1 2.6"/>
+  <g clip-path="url(#dclip)">
+    <circle cx="17.4" cy="20.2" r="4.6" fill="#1b4f8a"/>
+    <path d="M9.3 39.7c0-7.6 3.6-12.3 8.1-12.3s8.1 4.7 8.1 12.3z" fill="#1b4f8a"/>
+    <circle cx="30.5" cy="25.6" r="3.5" fill="#4a9fd8"/>
+    <path d="M24.9 39.7c0-5 2.5-8.1 5.6-8.1s5.6 3.1 5.6 8.1z" fill="#4a9fd8"/>
+  </g>
+  <g fill="#c8912f">
+    <ellipse cx="31.8" cy="15.2" rx="2.5" ry="1.9" transform="rotate(-18 31.8 15.2)"/>
+    <path d="M33.6 14.9 33.8 8.3c1.8.5 3 1.6 3.2 3.1-.9-.7-1.9-1-3.4-1z"/>
+    <rect x="33.2" y="8.2" width="1.25" height="6.7" rx="0.62"/>
+  </g>
+</svg>
